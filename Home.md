@@ -18,5 +18,5 @@ Often we need a portable pipette holder that can be taken to the field or to cla
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/box and elastic.jpg|alt=treasure]]
 
 ## Step 6. print hooks
-[[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dmodelimage.png|alt=printed]]
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dmodelimage.png|alt=printed]]  
 [[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
