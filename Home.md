@@ -37,7 +37,7 @@ We used white tape for clarity but transparent looks better
 
 **We have used it for several years without any issues. Make sure you put enough padding so it does not rattle during transportation. We also added a small box with tips. We keep them sterile by putting them in sterile centrifuge tubes.**
 
-## Step 8. Find another box and eat all the chocolate
+## Step 8. Find another box ... eat all the chocolate ...
 ![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/4f8bb537-0476-4743-b277-90d48936be25)
 
 
