@@ -12,6 +12,7 @@ Often we need a portable pipette holder that can be taken to the field or to cla
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic.jpg|alt=perform extraction]]
 
 ## Step 4. Discard byproducts
+
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic byproducts.jpg|alt=discard]]
 
 ## Step 5. Admire your treasure
