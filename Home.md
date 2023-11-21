@@ -24,3 +24,13 @@ Often we need a portable pipette holder that can be taken to the field or to cla
 ## Step 7. Tape it. I used white tape for clarity but transparent looks better
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/final.jpg|alt=Voila]]  
 [[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
+
+
+**I have used it for several years without any issues. Make sure you put enough padding so it does not rattle during transportation. I also added a small box with tips. I keep them sterile by putting them in sterile centrifuge tubes.**
+
+## Step 8. Find another box and eat all the chocolate
+![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/4f8bb537-0476-4743-b277-90d48936be25)
+
+
+
+
