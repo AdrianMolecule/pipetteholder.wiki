@@ -14,10 +14,8 @@ Often we need a portable pipette holder that can be taken to the field or to cla
 ## Step 4. Discard byproducts
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic byproducts.jpg|alt=discard]]
 
-
 ## Step 5. Admire your treasure
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/box and elastic.jpg|alt=treasure]]
-
 
 ## Step 6. print hooks
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dprintimage.png|alt=printed]]
