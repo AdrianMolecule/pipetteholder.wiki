@@ -1,5 +1,5 @@
 
-# Sweet Project, Portable, almost zero cost pipette holder
+# Sweet Project... Portable, almost zero cost pipette holder
 
 Often, we need a portable pipette holder that can be taken to the field or to classes, demos etc. A perfectly functional one can be built using recycled materials: A chocolate box for the case, some foam for padding and some 3D printed hooks. Here we document this build and provide all the necessary files.
 
@@ -25,9 +25,14 @@ Often, we need a portable pipette holder that can be taken to the field or to cl
 or locally stored at:
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/model/pipette%20hook.stl|alt=treasure]]
 
-## Step 7. Tape it. We used white tape for clarity but transparent looks better
+## Step 7. Tape it.  
+We used white tape for clarity but transparent looks better
+
+
+
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/final.jpg|alt=Voila]]  
-[[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
+[[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs
+
 
 
 **We have used it for several years without any issues. Make sure you put enough padding so it does not rattle during transportation. We also added a small box with tips. We keep them sterile by putting them in sterile centrifuge tubes.**
