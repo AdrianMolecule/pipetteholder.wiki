@@ -19,7 +19,10 @@ Often we need a portable pipette holder that can be taken to the field or to cla
 
 ## Step 6. Print hooks
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dmodelimage.png|alt=printed]]  
-[[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
+[[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]   
+
+or locally stored at:
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/model/pipette%20hook.stl|alt=treasure]]
 
 ## Step 7. Tape it. I used white tape for clarity but transparent looks better
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/final.jpg|alt=Voila]]  
