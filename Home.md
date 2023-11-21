@@ -22,5 +22,5 @@ Often we need a portable pipette holder that can be taken to the field or to cla
 [[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
 
 ## Step 7. Tape it. I used white tape for clarity but transparent looks better
-[[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dmodelimage.png|alt=printed]]  
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/final.jpg|alt=Voila]]  
 [[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
