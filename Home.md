@@ -1,0 +1,24 @@
+# Portable low cost pipette holder
+
+Often we need a portable pipette holder that can be taken to the field or to classes, demos etc. A perfectly functional one can be built using recycled materials: A chocolate box for the case, some foam for padding and some3D printed hooks. Here we document this build and provide all the necessary files.
+
+## Step 1. Find a box and eat all the chocolate
+![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/4f8bb537-0476-4743-b277-90d48936be25)
+
+## Step 2. Find an elastic donor
+![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/d27f906c-f2fb-4884-98cb-5375f06a8f43)
+
+## Step 3. Perform surgery 
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic.jpg|alt=perform extraction]]
+
+## Step 4. Discard byproducts
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic byproducts.jpg|alt=discard]]
+
+
+## Step 5. Admire your treasure
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/box and elastic.jpg|alt=treasure]]
+
+
+## Step 6. print hooks
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dprintimage.png|alt=printed]]
+[[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]
