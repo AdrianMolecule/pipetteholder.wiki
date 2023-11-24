@@ -43,5 +43,5 @@ We used white tape for clarity but transparent looks better
 
 ***
 
-[bill of materials](https://github.com/AdrianMolecule/pipetteholder/blob/master/bom.txt)
+## [bill of materials](https://github.com/AdrianMolecule/pipetteholder/blob/master/bom.txt)
 
