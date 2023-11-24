@@ -25,7 +25,6 @@ Often, we need a portable pipette holder that can be taken to the field or to cl
 or locally stored at:
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/model/pipette hook.stl]]
 
-[text](https://github.com/AdrianMolecule/pipetteholder/blob/master/bom.txt)
 
 ## Step 7. Tape it.  
 We used white tape for clarity but transparent looks better
