@@ -31,7 +31,7 @@ We used white tape for clarity but transparent looks better
 
 
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/final.jpg|alt=Voila]]  
-[[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs
+
 
 
 
@@ -40,4 +40,4 @@ We used white tape for clarity but transparent looks better
 ## Step 8. Find another box, eat all the chocolate ...
 ![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/4f8bb537-0476-4743-b277-90d48936be25)
 
-[[https://github.com/AdrianMolecule/pipetteholder/blob/master/bom.txt]alt=bill of materials]
+[[https://github.com/AdrianMolecule/pipetteholder/blob/master/bom.txt|alt=bill of materials]]
