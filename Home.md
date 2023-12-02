@@ -9,7 +9,7 @@ Often, we need a portable pipette holder that can be taken to the field or to cl
 ## Step 2. Find an elastic donor
 ![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/d27f906c-f2fb-4884-98cb-5375f06a8f43)
 
-## Step 3. Perform surgery 
+## Step 3. Mine the elastic
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic.jpg|alt=perform extraction]]
 
 ## Step 4. Admire your treasure
