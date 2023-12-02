@@ -12,13 +12,10 @@ Often, we need a portable pipette holder that can be taken to the field or to cl
 ## Step 3. Perform surgery 
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic.jpg|alt=perform extraction]]
 
-## Step 4. Discard byproducts
-[[https://github.com/AdrianMolecule/pipetteholder/blob/master/get the elastic byproducts.jpg|alt=discard]]
-
-## Step 5. Admire your treasure
+## Step 4. Admire your treasure
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/box and elastic.jpg|alt=treasure]]
 
-## Step 6. Print hooks
+## Step 5. Print hooks
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/3dmodelimage.png|alt=printed]]  
 [[https://www.tinkercad.com/dashboard?type=tinkercad&collection=projects&id=5q4BXfvo3Zs]]   
 
@@ -26,7 +23,7 @@ or locally stored at:
 [[https://github.com/AdrianMolecule/pipetteholder/blob/master/model/pipette hook.stl]]
 
 
-## Step 7. Tape it.  
+## Step 6. Tape it.  
 We used white tape for clarity but transparent looks better
 
 
@@ -38,7 +35,7 @@ We used white tape for clarity but transparent looks better
 
 **We have used it for several years without any issues. Make sure you put enough padding so it does not rattle during transportation. We also added a small box with tips. We keep them sterile by putting them in sterile centrifuge tubes.**
 
-## Step 8. Find another box, eat all the chocolate ...
+## Step 7. Find another box, eat all the chocolate ...
 ![image](https://github.com/AdrianMolecule/pipetteholder/assets/23076183/4f8bb537-0476-4743-b277-90d48936be25)
 
 ***
